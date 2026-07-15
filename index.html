@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yashi Tiwari — CSE Student & Developer</title>
+<meta name="description" content="Portfolio of Yashi Tiwari, CSE student at GLA University. Projects, skills, and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- HEADER -->
+<header class="site-header" id="header">
+  <div class="wrap header-inner">
+    <a href="#hero" class="logo">Yashi <span class="logo-dot">T</span>iwari</a>
+
+    <nav class="nav" id="nav">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Notes</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+    <div class="blob blob-c"></div>
+
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow tape">hello, world 👋</p>
+        <h1 class="hero-title">
+          I'm <span class="script">Yashi</span><br>
+          I build things<br>
+          for the <span class="underline-wavy">web</span>.
+        </h1>
+        <p class="hero-sub">
+          Hey! I'm a B.Tech CSE student at GLA University, turning ideas into code and bugs into lessons.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="hireMeBtn">Hire Me</button>
+          <a href="#projects" class="btn btn-ghost">See my work ↓</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="polaroid">
+          <span class="polaroid-tape"></span>
+          <img src="yashi.jpeg" alt="Yashi Tiwari smiling outdoors" loading="eager">
+        </div>
+
+        <div class="terminal-card">
+          <div class="terminal-bar">
+            <span class="dot dot-pink"></span>
+            <span class="dot dot-mint"></span>
+            <span class="dot dot-gold"></span>
+            <span class="terminal-title">whoami.js</span>
+          </div>
+          <pre class="terminal-body"><code><span class="tk-key">const</span> <span class="tk-var">yashi</span> = {
+  <span class="tk-prop">role</span>: <span class="tk-str">"CSE Undergrad"</span>,
+  <span class="tk-prop">based</span>: <span class="tk-str">"Mathura, UP"</span>,
+  <span class="tk-prop">solved</span>: <span class="tk-str">"200+ DSA problems"</span>,
+  <span class="tk-prop">loves</span>: [<span class="tk-str">"clean UI"</span>, <span class="tk-str">"GenAI"</span>]
+};
+
+<span class="tk-comment">// always learning something new</span></code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <p class="eyebrow tape tape-mint">about me</p>
+      <h2 class="section-title">A little about my story <span class="underline-wavy">so far</span></h2>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Intro</h3>
+          <p>
+            I'm a Computer Science undergraduate who enjoys the moment an idea turns into
+            a working interface from the first wireframe to the last pixel of padding.
+            I care about writing code that's clean enough to hand to someone else without
+            an apology attached.
+          </p>
+
+          <div class="more-about" id="moreAbout">
+            <h4>Education</h4>
+            <ul class="timeline">
+              <li><strong>B.Tech CSE</strong> | GLA University · CPI 8.64 (through 4th semester)</li>
+              <li><strong>XII, CBSE</strong> | Adani Public School · 89.4% (2024)</li>
+              <li><strong>X, CBSE</strong> | Adani Public School · 89.5% (2022)</li>
+            </ul>
+
+            <h4>Experience &amp; coursework</h4>
+            <p>
+              Hands-on academic project work in Data Structures &amp; Algorithms, OOP, DBMS,
+              Software Engineering.
+            </p>
+
+            <h4>Career goals</h4>
+            <p>
+              I'm aiming toward front-end and full-stack roles where I can build interfaces
+              people actually enjoy using, while staying close to emerging tools like
+              generative AI APIs.
+            </p>
+
+            <h4>Interests</h4>
+            <p>Competitive problem solving, UI design, and figuring out how new AI tools fit into real products.</p>
+          </div>
+
+          <button class="btn btn-text" id="toggleAbout">
+            <span id="toggleAboutLabel">Read more about me</span> <span class="chev">↓</span>
+          </button>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-num">8.64</span>
+            <span class="stat-label">CPI so far</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">200+</span>
+            <span class="stat-label">DSA problems solved</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">2026</span>
+            <span class="stat-label">Grad-track year</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="wrap">
+      <p class="eyebrow tape tape-pink">projects</p>
+      <h2 class="section-title">Things I've <span class="underline-wavy">built</span></h2>
+      <p class="section-sub">A few pieces of work I'm proud to show off — with more on the way.</p>
+
+      <div class="project-grid">
+
+        <article class="project-card">
+          <span class="tape-strip"></span>
+          <div class="project-thumb thumb-a">
+            <span class="thumb-emoji">🎬</span>
+          </div>
+          <div class="project-body">
+            <h3>NetflixGPT</h3>
+            <p>
+              A movie recommendation platform with a responsive UI, pulling real-time
+              titles from the TMDB API and generating personalised picks with the GPT API
+              plus multi-language support for wider accessibility.
+            </p>
+            <ul class="tech-tags">
+              <li>JavaScript</li><li>TMDB API</li><li>GPT API</li><li>Responsive UI</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/yashitiwari06" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <span class="tape-strip tape-strip-lavender"></span>
+          <div class="project-thumb thumb-d">
+            <span class="thumb-emoji">🍔</span>
+          </div>
+          <div class="project-body">
+            <h3>Swiggy Clone</h3>
+            <p>
+              A responsive, Swiggy inspired food ordering frontend that fetches live
+              restaurant listings and menu details from the Swiggy API, with search and
+              filtering to help users find a place to eat faster.
+            </p>
+            <ul class="tech-tags">
+              <li>React.js</li><li>Tailwind CSS</li><li>React Router</li><li>Custom Hooks</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/yashitiwari06" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <span class="tape-strip tape-strip-mint"></span>
+          <div class="project-thumb thumb-b">
+            <span class="thumb-emoji">🧩</span>
+          </div>
+          <div class="project-body">
+            <h3>200+ Days of DSA</h3>
+            <p>
+              An ongoing log of 200+ Data Structures &amp; Algorithms problems solved on
+              LeetCode the sharpening stone behind most of my problem-solving instincts.
+            </p>
+            <ul class="tech-tags">
+              <li>Java</li><li>Algorithms</li><li>Problem Solving</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://leetcode.com/u/yashitiwarii/" target="_blank" rel="noopener">LeetCode ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <span class="tape-strip tape-strip-gold"></span>
+          <div class="project-thumb thumb-c">
+            <span class="thumb-emoji">🎀</span>
+          </div>
+          <div class="project-body">
+            <h3>This Portfolio</h3>
+            <p>
+              You're looking at it a hand-built, responsive portfolio made with vanilla
+              HTML, CSS, and JavaScript, designed around a soft, pastel visual identity.
+            </p>
+            <ul class="tech-tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/yashitiwari06" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="wrap">
+      <p class="eyebrow tape tape-lavender">skills</p>
+      <h2 class="section-title">What I <span class="underline-wavy">work</span> with</h2>
+
+      <div class="skills-columns">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>Java</span><span>Confident</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:85%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>JavaScript</span><span>Confident</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:82%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>HTML + CSS</span><span>Very confident</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:90%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>React.js</span><span>Building with it</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:75%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>Tailwind CSS</span><span>Building with it</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:78%"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Tools &amp; platforms</h3>
+          <div class="chip-cloud">
+            <span class="chip">VS Code</span>
+            <span class="chip">IntelliJ IDEA</span>
+            <span class="chip">Git</span>
+            <span class="chip">GitHub</span>
+            <span class="chip">MySQL</span>
+          </div>
+          <h3 class="mt">Soft skills</h3>
+          <div class="chip-cloud">
+            <span class="chip chip-alt">Teamwork</span>
+            <span class="chip chip-alt">Communication</span>
+            <span class="chip chip-alt">Time Management</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS-->
+  <section class="achievements" id="achievements">
+    <div class="wrap">
+      <p class="eyebrow tape tape-mint">sticky notes</p>
+      <h2 class="section-title">A few things I'm <span class="underline-wavy">proud</span> of</h2>
+
+      <div class="notes-grid">
+        <div class="sticky-note note-pink">
+          <p>Solved <strong>200+ DSA problems</strong> on LeetCode, sharpening algorithmic thinking.</p>
+        </div>
+        <div class="sticky-note note-lavender">
+          <p>Earned a certificate in <strong>Introduction to Generative AI Studio</strong> by Google Cloud &amp; Simplilearn (Feb 2026).</p>
+        </div>
+        <div class="sticky-note note-gold">
+          <p>Maintaining a strong <strong>8.64 CPI</strong> through four semesters of core CS coursework.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow tape tape-pink">get in touch</p>
+      <h2 class="section-title">Let's build something <span class="underline-wavy">together</span></h2>
+      <p class="section-sub">Have a role, a project, or just want to say hi? My inbox is open.</p>
+
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name">
+            <span class="error-msg" id="nameError"></span>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+            <span class="error-msg" id="emailError"></span>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me a little about the opportunity..."></textarea>
+            <span class="error-msg" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-success" id="formSuccess">Thanks — your message has been noted! 🎀</p>
+        </form>
+
+        <div class="contact-side">
+          <a class="contact-link" href="mailto:yashitiwari2006@gmail.com">
+            <span class="contact-icon">✉️</span>
+            <span>yashitiwari2006@gmail.com</span>
+          </a>
+          <a class="contact-link" href="tel:+919499886938">
+            <span class="contact-icon">📱</span>
+            <span>+91 94998 86938</span>
+          </a>
+          <a class="contact-link" href="https://www.linkedin.com/in/yashi-tiwari-1a671134b/" target="_blank" rel="noopener">
+            <span class="contact-icon">💼</span>
+            <span>LinkedIn</span>
+          </a>
+          <a class="contact-link" href="https://github.com/yashitiwari06" target="_blank" rel="noopener">
+            <span class="contact-icon">💻</span>
+            <span>GitHub</span>
+          </a>
+          <a class="contact-link" href="https://leetcode.com/u/yashitiwarii/" target="_blank" rel="noopener">
+            <span class="contact-icon">🧩</span>
+            <span>LeetCode</span>
+          </a>
+          <p class="location-note">📍 Mathura, Uttar Pradesh, 281001</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Handcrafted with 🎀 by Yashi Tiwari — © <span id="year"></span></p>
+    <div class="footer-links">
+      <a href="https://github.com/yashitiwari06" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/yashi-tiwari-1a671134b/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#hero">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
